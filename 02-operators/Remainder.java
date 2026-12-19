@@ -1,8 +1,8 @@
-public class divide {
+public class Remainder {
     public static void main(String[] args) {
         int num1=10;
-        int num2=5;
-        int result = num1/num2;
+        int num2=3;
+        int result = num1%num2;
         System.out.println(result);
     }
 }
