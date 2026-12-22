@@ -23,9 +23,8 @@ public class Days {
             case 7:
                 System.out.println("sunday");
                 break;
-            case 8:
+            default:
                 System.out.println("invalid day");
-                break;
         }
     }
 }
