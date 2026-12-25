@@ -8,6 +8,6 @@ public class Name {
         Scanner sc = new Scanner(System.in);
         String name = sc.next();
         printMyName(name);         //call function
-        
+        sc.close();
     }
 }
