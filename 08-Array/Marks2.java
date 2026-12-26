@@ -1,4 +1,3 @@
-import java.util.*;
 public class Marks2 {
     public static void main(String[] args) {
         int []marks = new int[3];
