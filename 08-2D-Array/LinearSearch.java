@@ -17,7 +17,7 @@ public class LinearSearch {
         for(int i=0;i<rows;i++){
             for(int j=0;j<cols;j++){
                 if(numbers[i] [j]== x){
-            System.out.println("x found at location"+" "+i + " "+j );
+            System.out.println("x found at location"+" "+i + ", "+j );
                 }
             }
             System.out.println();
