@@ -18,7 +18,7 @@ public class Input2DArray {
                 System.out.print(numbers [i][j]+ " " );
             }
             System.out.println();
-            sc.close();
         }
+        sc.close();
     }
 }
