@@ -1,4 +1,3 @@
-import java.util.*; 
 public class indexing {
     public static void main(String[] args) {
         String sentence = "ankit faujdar";
