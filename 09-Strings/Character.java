@@ -11,5 +11,6 @@ public class Character {
         for(int i=0;i<Character.length();i++){
             System.out.println(Character.charAt(i));
         }
+        sc.close();
     }
 }
