@@ -11,22 +11,19 @@ public class SecondLargest {
         }
 
         int max = arr[0];
-        for (int i = 1; i < n; i++) {
-            if (arr[i] > max) {
-                max = arr[i];
+        for (int i=1;i<n;i++) {
+            if (arr[i]>max) {
+                max =arr[i];
             }
         }
-
         int second = Integer.MIN_VALUE;
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i <n;i++) {
             if (arr[i] < max && arr[i] > second) {
-                second = arr[i];
+                second=arr[i];
             }
         }
-
-        System.out.println("max = " + max);
-        System.out.println("second = " + second);
-
+        System.out.println("max = " +max);
+        System.out.println("second = " +second);
         sc.close();
     }
 }
